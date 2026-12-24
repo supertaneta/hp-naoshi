@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>さくら塗装店（見本）｜さいたま市の外壁・屋根の塗りかえ</title>
+<style>
+:root{--paper:#F5F7F6;--ink:#14212A;--ai:#1D4F6E;--ki:#F3C22B;--line:#C9D2D6;--wall:#E9E2D0}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;background:var(--paper);color:var(--ink);line-height:1.8;font-size:17px;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:var(--ai);color:#fff;padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.name{font-weight:800;font-size:20px;letter-spacing:.04em}
+.since{font-size:13px;opacity:.85}
+.hero{padding:36px 0 8px}
+h1{font-size:clamp(30px,8.4vw,52px);line-height:1.28;font-weight:800;letter-spacing:.01em}
+.lead{margin-top:14px;font-size:17px;max-width:30em}
+.tel{display:block;margin-top:22px;font-size:clamp(34px,10vw,56px);font-weight:800;text-decoration:none;color:var(--ai);line-height:1.1;font-feature-settings:"tnum"}
+.hours{font-size:15px;margin-top:6px}
+.iro{margin-top:34px;background:#fff;border:2px solid var(--ink);padding:18px}
+.iro h2{font-size:19px;margin-bottom:4px}
+.iro p{font-size:15px}
+.house{display:block;width:100%;max-width:420px;margin:14px auto 6px}
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+.chip{border:2px solid var(--ink);background:#fff;padding:0;cursor:pointer;font:inherit;text-align:left}
+.chip span{display:block;height:54px}
+.chip b{display:block;font-size:12px;font-weight:600;padding:4px 6px;line-height:1.3}
+.chip[aria-pressed=true]{outline:4px solid var(--ki);outline-offset:1px}
+.chip:focus-visible,a:focus-visible{outline:4px solid var(--ki);outline-offset:2px}
+.picked{font-size:15px;margin-top:10px;font-weight:600}
+section{padding:40px 0 0}
+h2{font-size:24px;line-height:1.4;font-weight:800}
+table{width:100%;border-collapse:collapse;margin-top:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;font-size:16px;vertical-align:top}
+td:last-child{text-align:right;white-space:nowrap;font-weight:700;font-feature-settings:"tnum"}
+.note{font-size:14px;margin-top:8px}
+ol{list-style:none;padding:0;margin-top:14px;counter-reset:s}
+ol li{counter-increment:s;padding:14px 0 14px 56px;border-bottom:1px solid var(--line);position:relative}
+ol li::before{content:counter(s);position:absolute;left:0;top:12px;width:40px;height:40px;background:var(--ki);font-weight:800;font-size:20px;display:grid;place-items:center}
+ol b{display:block;font-size:18px}
+dl{margin-top:14px;background:#fff;border-top:4px solid var(--ai)}
+dl div{display:grid;grid-template-columns:6em 1fr;border-bottom:1px solid var(--line);padding:12px 10px}
+dt{font-weight:700}
+footer{margin-top:44px;padding:20px 0;font-size:13px;border-top:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);padding:10px 12px;display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+.bar a{display:block;text-align:center;text-decoration:none;font-weight:800;padding:14px 6px;font-size:17px}
+.bar .call{background:var(--ki);color:var(--ink)}
+.bar .mail{background:#fff;color:var(--ink)}
+@media(min-width:760px){.chips{grid-template-columns:repeat(10,1fr)}.bar{position:static;max-width:720px;margin:36px auto 0}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="name">さくら塗装店</span><span class="since">さいたま市桜区　創業1988年</span></div></header>
+<main class="wrap">
+<div class="hero">
+<h1>外壁の塗りかえ、<br>まず見に行きます。</h1>
+<p class="lead">見積もりは無料です。家を見て、塗る面の広さを測ってから、金額をお出しします。しつこい電話はしません。</p>
+<a class="tel" href="tel:0480000000">048-000-0000</a>
+<p class="hours">受付　月曜から土曜　8時から18時（日曜・祝日は休み）</p>
+</div>
+
+<div class="iro">
+<h2>壁の色を、ここで試せます</h2>
+<p>色の札を押すと、下の家の壁の色が変わります。</p>
+<svg class="house" viewBox="0 0 420 240" role="img" aria-label="家の絵。壁の色が選んだ色に変わります">
+<rect x="0" y="200" width="420" height="40" fill="#DDE5DF"/>
+<polygon points="40,110 210,24 380,110" fill="#2B3A44"/>
+<rect id="wall" x="62" y="110" width="296" height="96" fill="#E9E2D0"/>
+<rect x="92" y="134" width="56" height="44" fill="#fff" stroke="#14212A" stroke-width="4"/>
+<line x1="120" y1="134" x2="120" y2="178" stroke="#14212A" stroke-width="3"/>
+<rect x="272" y="134" width="56" height="44" fill="#fff" stroke="#14212A" stroke-width="4"/>
+<line x1="300" y1="134" x2="300" y2="178" stroke="#14212A" stroke-width="3"/>
+<rect x="188" y="138" width="44" height="68" fill="#6B4A34"/>
+<circle cx="224" cy="174" r="3" fill="#F3C22B"/>
+</svg>
+<div class="chips" id="chips"></div>
+<p class="picked" id="picked" aria-live="polite">いまの色：きなり</p>
+</div>
+
+<section>
+<h2>料金の目安（30坪・2階建て）</h2>
+<table>
+<tr><th>外壁の塗りかえ（シリコン塗料）</th><td>68万円から</td></tr>
+<tr><th>屋根の塗りかえ</th><td>24万円から</td></tr>
+<tr><th>外壁と屋根をいっしょに</th><td>86万円から</td></tr>
+<tr><th>足場（上の金額に含みます）</th><td>0円</td></tr>
+</table>
+<p class="note">金額は税込みです。壁の傷み具合と塗る面の広さで変わります。見積もりのあとに金額が上がることはありません。</p>
+</section>
+
+<section>
+<h2>ご依頼から完成まで</h2>
+<ol>
+<li><b>電話かメールで連絡</b>都合のよい日を教えてください。</li>
+<li><b>家を見に行く（30分ほど）</b>壁と屋根を見て、広さを測ります。</li>
+<li><b>見積もりを届ける</b>3日以内に、紙でお持ちします。</li>
+<li><b>工事（10日から14日）</b>足場、洗い、下塗り、仕上げの順に進めます。</li>
+<li><b>いっしょに確認して完成</b>塗り残しが無いか、家の周りを一緒に歩いて確かめます。</li>
+</ol>
+</section>
+
+<section>
+<h2>店の案内</h2>
+<dl>
+<div><dt>店の名前</dt><dd>さくら塗装店</dd></div>
+<div><dt>場所</dt><dd>さいたま市桜区（この見本は架空の店です）</dd></div>
+<div><dt>電話</dt><dd><a href="tel:0480000000">048-000-0000</a></dd></div>
+<div><dt>受付</dt><dd>月曜から土曜　8時から18時</dd></div>
+<div><dt>伺える地域</dt><dd>さいたま市・戸田市・蕨市・川口市</dd></div>
+</dl>
+</section>
+<footer>この画面は、ホームページの見本です。店の名前・電話番号・金額は例です。</footer>
+</main>
+<nav class="bar" aria-label="連絡する">
+<a class="call" href="tel:0480000000">電話する</a>
+<a class="mail" href="mailto:info@example.com">メールで相談</a>
+</nav>
+<script>
+const colors=[["きなり","#E9E2D0"],["しろ","#F4F4EF"],["うす灰","#C9CDCB"],["すな色","#D4C3A3"],["うす茶","#B9967A"],["わか草","#B7C4A1"],["そら色","#B4CBD6"],["あい","#35607A"],["こげ茶","#5E4638"],["すみ","#3A4046"]];
+const box=document.getElementById('chips'),wall=document.getElementById('wall'),picked=document.getElementById('picked');
+colors.forEach(([n,c],i)=>{const b=document.createElement('button');b.className='chip';b.type='button';b.setAttribute('aria-pressed',i===0);const s=document.createElement('span');s.style.background=c;const t=document.createElement('b');t.textContent=n;b.append(s,t);b.addEventListener('click',()=>{wall.setAttribute('fill',c);picked.textContent='いまの色：'+n;box.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});box.appendChild(b)});
+</script>
+</body>
+</html>
